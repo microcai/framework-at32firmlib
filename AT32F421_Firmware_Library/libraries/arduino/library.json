@@ -1,0 +1,5 @@
+{
+  "name": "AT32F4 PIO Arduino Lib",
+  "version": "0.0.3",
+  "description": "An Arduino library for ArterTek AT32F4 MCU's"
+}
